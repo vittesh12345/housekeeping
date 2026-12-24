@@ -2,7 +2,7 @@
 
 For a property company whose five data feeds disagree: import a messy file, see what was fixed, answer the questions only a person can, and export data people trust.
 
-**Live URL:** _add after deploying_
+**Live URL:** https://housekeeping-delta-henna.vercel.app
 **Track:** 3, Messy Property Data
 **Video walkthrough:** _add after recording_
 
@@ -62,8 +62,8 @@ Open http://localhost:3000. No environment variables are needed locally.
 ## Deploying
 
 1. Push this repo to GitHub and import it at vercel.com/new.
-2. In the Vercel project, open **Storage** and add a **Neon** Postgres database. That sets `DATABASE_URL`.
-3. Redeploy. Tables are created on the first request.
+2. In the Vercel project, open **Storage** and add a **Neon** Postgres database on the free plan. Connect it to the project and leave the connection name empty, so it sets `DATABASE_URL`.
+3. Redeploy. Until then the site shows "This page couldn't load", because the first deployment has no database. Tables are created on the first request.
 
 Any host that runs Node and any Postgres will work: set `DATABASE_URL`, then `npm run build` and `npm start`.
 
