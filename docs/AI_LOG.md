@@ -17,6 +17,7 @@ _Add any other tool you use from here on._
 - **Combining look-alikes.** Its first version treated "these 2 of 10 are the same house" as "and the other 8 are not". The tests passed, because none covered a partial merge. It showed up when the open-question count fell too far in a browser run. The rule was changed and a test added.
 - **Source ranking.** A plain "county beats legacy" order would suggest $341,000 for 4347 Ash Ave. The clean reference file says $322,000. The county row also claims 45,000 square feet, so rows with an impossible value now rank lower.
 - **Trends from one row.** The first quality table reported "down 55 points" for a source that had sent a single row.
+- **Listing dates.** A second file from the same source moved "first listed" dates later, though the rule says to keep the earliest. The tests only covered dates within one file. It showed up in the week 2 preview on the live site.
 
 ## How the work was verified
 

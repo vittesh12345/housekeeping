@@ -136,6 +136,11 @@ describe("a second import", () => {
     const s = run([[{}], [{ list_price: "150000" }]]);
     expect(s.houses[0]).toMatchObject({ status: "ready", values: { list_price: 150000 } });
   });
+  it("never moves the first-listed date later, but does move it earlier", () => {
+    const listed = (next: string) => run([[{ listed_date: "2026-05-01" }], [{ listed_date: next }]]).houses[0].values.listed_date;
+    expect(listed("2026-06-01")).toBe("2026-05-01");
+    expect(listed("2026-04-01")).toBe("2026-04-01");
+  });
   it("can't replace a good price with an impossible one", () => {
     expect(run([[{}], [{ list_price: "12" }]]).houses[0].values.list_price).toBe(200000);
   });

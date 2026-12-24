@@ -36,8 +36,12 @@ function rankRows(rows: CleanRow[], field: Field): CleanRow[] {
     Number(isShaky(a)) - Number(isShaky(b)) || rank(a) - rank(b) || b.importId - a.importId || a.rowNo - b.rowNo);
 }
 
-/** A source's newer import replaces its own older value, but only if the newer value is usable. */
+/**
+ * A source's newer import replaces its own older value, but only if the newer value is usable.
+ * Listing dates are the exception: the first one is the earliest ever seen, so none are dropped.
+ */
 function currentRows(rows: CleanRow[], field: Field): CleanRow[] {
+  if (field === "listed_date") return rows;
   const newest = new Map<string, number>();
   for (const r of rows) {
     if (r.cells[field].value !== null) newest.set(r.source, Math.max(newest.get(r.source) ?? 0, r.importId));
