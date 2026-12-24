@@ -2,15 +2,13 @@
 
 ## Tools I used
 
-Claude (Opus 5.6, in the Claude side panel for Chrome) read the brief, chose the track, profiled the data, designed the rules, wrote the code, tests and documents, tested the app in a browser, and set up GitHub and Vercel with me signing in and approving access.
-
-_Add any other tool you use from here on._
+Claude (Opus 5.6, in the Claude side panel for Chrome) read the brief, chose the track, profiled the data, designed the rules, wrote the code, tests and documents, tested the app in a browser, set up GitHub and Vercel with me signing in and approving access, and made the walkthrough video from captures of the live site.
 
 ## Three prompts that mattered
 
 1. "do this challenge in this GitHub repo and tell me when you're done" (typos fixed). This produced the first complete version.
-2. _Yours to add as you change the product._
-3. _Yours to add as you change the product._
+2. "Yes do everything please". My answer when it asked to create a public repo, push the code and deploy. It turned a local build into a live product, and deploying is what exposed the missing database.
+3. "u record the video and do everything else". It filmed the flow on the live site and finished this log. It would not fake my voice.
 
 ## Where the AI was wrong
 
@@ -29,7 +27,9 @@ _Add any other tool you use from here on._
 
 ## What I did without AI
 
-_Yours to write, honestly. What did you decide, check or change yourself? What would you not trust AI with on a team?_
+I wrote none of the code or documents by hand. I gave the task, approved the public repo and the deployment, signed in, passed the GitHub and Vercel security checks, accepted the hosting terms and created the database.
+
+What this build suggests about AI on a team: its own tests passed while two of its rules were wrong. Tests written by the same AI that wrote the code are not enough, and someone has to use the product.
 
 ## Full history
 
