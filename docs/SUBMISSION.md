@@ -2,13 +2,13 @@
 
 - [ ] Name, email, resume or LinkedIn
 - [x] Track 3, Messy Property Data
-- [ ] Deployed URL
+- [x] Deployed URL: https://housekeeping-delta-henna.vercel.app
 - [x] Demo login: none needed
-- [ ] Repo URL
+- [x] Repo URL: https://github.com/vittesh12345/housekeeping
 - [ ] Video walkthrough, 3 to 5 minutes
 - [ ] AI interaction history link
 - [ ] AI log: finish the parts marked in italics
-- [x] Decision log (add the deployment note)
+- [x] Decision log
 - [ ] Start and end time with timezone, and hours worked
 
 ## Video outline

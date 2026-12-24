@@ -2,7 +2,7 @@
 
 ## Tools I used
 
-Claude (Opus 5.6, in the Claude side panel for Chrome) read the brief, chose the track, profiled the data, designed the rules, wrote the code, tests and documents, and tested the app in a browser.
+Claude (Opus 5.6, in the Claude side panel for Chrome) read the brief, chose the track, profiled the data, designed the rules, wrote the code, tests and documents, tested the app in a browser, and set up GitHub and Vercel with me signing in and approving access.
 
 _Add any other tool you use from here on._
 
@@ -23,6 +23,7 @@ _Add any other tool you use from here on._
 - **Against known answers.** The messy file is cleaned and compared with the challenge's clean file: 478 of 480 values match, 0 are wrong, 2 are waiting for a person.
 - **Automated tests** for each rule, including the edges: a price of exactly $10,000, impossible dates, a ZIP from the wrong state, two people answering the same question at once.
 - **A browser run** of the whole flow on a production build with a real Postgres server, then a restart to confirm the data was still there.
+- **On the live site:** the sample was imported and accepted, one price was approved, and the answer survived a redeploy.
 - **Bad input:** wrong columns, the same file twice, and a 12,000-row file.
 
 ## What I did without AI

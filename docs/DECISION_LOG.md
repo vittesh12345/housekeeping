@@ -36,7 +36,7 @@ A data manager gets property files from five sources that contradict each other.
 - **Combining look-alikes closed too much.** Combining 2 of 10 addresses silently marked the other 8 as separate houses. Found by clicking through the flow in a browser, where the open count fell further than it should have. Now the rest stay open, with a test.
 - **The problem table was clipped on phones.** Found in screenshots at 375 pixels wide.
 - **A one-row delivery showed as "down 55 points".** Found with the week 2 file. Trends now need five rows in both files.
-- **Deployment:** _add what happened when you deployed_
+- **Deployment:** The first deployment went out before the database existed, so every page showed "This page couldn't load". That was the guard working: the app refuses to run on Vercel without `DATABASE_URL`. Connecting a Neon database and redeploying fixed it. To check persistence, a decision was saved on the live site, the app was redeployed, and the decision was still there.
 
 ## Hosting and cost
 
