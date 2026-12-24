@@ -4,7 +4,7 @@ For a property company whose five data feeds disagree: import a messy file, see 
 
 **Live URL:** https://housekeeping-delta-henna.vercel.app
 **Track:** 3, Messy Property Data
-**Video walkthrough:** [docs/walkthrough.mp4](docs/walkthrough.mp4) (3:50, captions, no sound). Made from captures of the live site.
+**Video walkthrough:** [watch it here](https://housekeeping-delta-henna.vercel.app/walkthrough.mp4) (3:50, captions, no sound). Made from captures of the live site.
 
 ## The problem
 
